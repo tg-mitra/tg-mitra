@@ -83,9 +83,6 @@ I have been writing software since 2002 and architecting it for the last 11 year
 
 **AI, ML & Agentic Systems · 2018 – 2026**
 
-- **Principal Consultant** — Gyansys Infotech *(2025–2026)* · GraphRAG, SLMs, AWS Data Lake, continuous training & model monitoring
-- **Solution Architect** — Astria Digital *(2023–2025)* · LLM solution design, RAG, LangChain, Hugging Face, OpenAI toolkits
-- **Principal Architect** — iBaseIT *(2022)* · LLM (OpenAI) and deep learning on AWS, microservice & graph data architecture
 - **Technology Manager** — Firstcry.com *(2021)* · Python ML models for marketing prediction, data modeling and architecture
 - **Principal Architect, Full Stack** — Ayan Infotech *(2020–2021)* · ML model fine-tuning for sales prediction, product architecture
 - **Architect** — Wipro Limited *(2018–2020)* · ML and DL model development and fine-tuning, IBM Watson Machine Learning
