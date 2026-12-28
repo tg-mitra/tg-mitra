@@ -79,33 +79,6 @@ I have been writing software since 2002 and architecting it for the last 11 year
 
 ---
 
-### 💼 Career at a glance
-
-**AI, ML & Agentic Systems · 2018 – 2026**
-
-- **Principal Architect** — Stellar Idea labs *(2021)* · LLM and deep learning on AWS, microservice & data architecture
-- **Principal Architect, Full Stack** — Ayan Infotech *(2020–2021)* · ML model fine-tuning for sales prediction, product architecture
-- **Architect** — Wipro Limited *(2018–2020)* · ML and DL model development and fine-tuning, IBM Watson Machine Learning
-
-<details>
-<summary><b>Before that — engineering and architecture leadership since 2002</b></summary>
-
-<br>
-
-| Years | Role | Company |
-| --- | --- | --- |
-| 2013–2018 | Senior Solution Architect | Dolphin Foundry, Bengaluru |
-| 2012–2013 | Tech Lead | LearningMate Solutions, Kolkata |
-| 2011–2012 | Team Lead | Innopark India, Hyderabad |
-| 2008–2011 | Team Lead | Game Theorem, Mauritius |
-| 2005–2008 | Team Lead | Go-Gulf FZE, Dubai |
-| 2004–2005 | Team Leader | Indus Net Technologies, Kolkata |
-| 2002–2004 | Developer | Pixels Media / EbizIndia, Kolkata |
-
-Microservice and DB architecture, NoSQL and relational data modeling, large-scale eCommerce and social platforms, team leadership across Node.js, Python, PHP and React.
-
-</details>
-
 **Education** — MBA (Systems/IT), GITAM University · BCA, CV Raman University  
 **Certifications** — Machine Learning, HarvardX · Data Science: R Basics, HarvardX · Google Data Analytics, Coursera
 
